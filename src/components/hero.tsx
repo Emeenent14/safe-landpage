@@ -1,4 +1,4 @@
-const hero = () => {
+const Hero = () => {
   return (
      <section className="bg-[#F1F6F7] border-b border-gray-200 pb-32">
       <div className="max-w-6xl mx-auto px-6 pt-16 pb-20">
@@ -28,4 +28,4 @@ const hero = () => {
   )
 }
 
-export default hero
+export default Hero
