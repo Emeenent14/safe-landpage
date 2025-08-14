@@ -66,12 +66,12 @@ const App: React.FC = () => {
               </div>
       </section>
 
-      <section className="flex flex-col items-center p-24">
+      <section className="flex flex-col items-center p-24 ">
         <h6 className="font-semibold text-sm text-[#2A8E9A]">OUR MISSION</h6>
         <h1 className="font-semibold text-4xl text-center py-4">We've helped <br/>innovative companies</h1>
         <p className="text-center text-gray-600 font-semibold tracking-tight"> Our soul purpose is to strengthen the trust  in online trsansactions <br/>to make it a place where people are not scared </p>
 
-        <div className="flex space-x-20 my-6 py-6">
+        <div className="flex space-x-20 my-6 py-6 ">
           <div className="flex flex-col items-center text-center space-y-3 ">
             <h1 className="font-semibold text-5xl">25%</h1>
             <h6 className=' font-semibold text-sm text-gray-600'>Revenue business</h6>
@@ -86,19 +86,29 @@ const App: React.FC = () => {
           </div>
         </div>
 
-        <div className="my-6 py-6">
-            <h6 className="font-semibold text-sm text-[#2A8E9A]">CHOOSE PLAN:</h6>
-            <div className="flex space-x-4">
-              <div>plus </div>
-              <div>premium</div>
+        <div className="my-6 w-full  ">
+            <h6 className="font-semibold text-sm text-[#2A8E9A] text-center">CHOOSE PLAN:</h6>
+            <div className="flex space-x-4 w-ful">
+              <div className=" flex-1 bg-[#EFF5F5] p-12 my-10 rounded-2xl">plus </div>
+              <div className="flex-1 bg-[#2A8E9E] p-12 my-10 rounded-2xl">premium</div>
             </div>
         </div>
+      </section >
+      
 
-
+      <section className="flex justify-between px-20 bg-[#013347] text-gray-200 mx-28 rounded-2xl">
+        <div className="flex flexx-col">
+            <h6 className="font-semibold text-sm text-[#2A8E9A]">STEPS</h6>
+            <h2 className="text-3xl font-bold">Ready to levl up your payment process?</h2>
+            <p className="mt-4 max-w-xl">
+              Join SafeSwap today and make trust the default for your online deals.
+            </p>
+        </div>
+        <div className=""> hi arigato</div>
       </section>
 
       {/* Footer */}
-      <footer className="text-center py-6 text-gray-500 text-sm border-t border-gray-200">
+      <footer className="bg-[#2A8E9E] text-center py-6 text-gray-500 text-sm border-t border-gray-200">
         © {new Date().getFullYear()} SafeSwap. All rights reserved.
       </footer>
     </div>
